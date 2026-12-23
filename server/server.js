@@ -13,13 +13,22 @@ dotenv.config();
 // Create Express application
 const app = express();
 
+// CORS configuration
+const allowedOrigin =
+  process.env.CLIENT_URL || "http://localhost:5173";
+
+app.use(
+  cors({
+    origin: allowedOrigin,
+  })
+);
+
 // Middleware
-app.use(cors());
 app.use(express.json());
 
-// Test route
+// Health check route
 app.get("/", (req, res) => {
-  res.send("Welcome to BinBridge Smart Waste Management!");
+  res.status(200).send("EcoTrack Smart Waste Management API is running!");
 });
 
 // User routes
@@ -36,14 +45,13 @@ const startServer = async () => {
     const PORT = process.env.PORT || 5000;
 
     app.listen(PORT, () => {
-      console.log(`BinBridge server running on port ${PORT}`);
+      console.log(`EcoTrack server running on port ${PORT}`);
     });
-
   } catch (error) {
     console.error("Server startup failed:", error.message);
     process.exit(1);
   }
 };
 
-// Run application
+// Start application
 startServer();
