@@ -2346,3 +2346,413 @@ footer {
 .admin-modal-delete .admin-delete-report-btn {
   margin-top: 5px;
 }
+
+/* =========================================
+   ECOTRACK - PURPLE & GREEN THEME
+========================================= */
+
+:root {
+  --eco-purple: #4C1D95;
+  --eco-violet: #7C3AED;
+  --eco-mint: #86EFAC;
+  --eco-lavender: #F5F3FF;
+  --eco-text: #35245A;
+  --eco-muted: #746B85;
+}
+
+/* General */
+body {
+  background: #ffffff;
+  color: var(--eco-text);
+}
+
+/* Navigation */
+.navbar {
+  background: var(--eco-purple);
+  box-shadow: 0 3px 15px rgba(76, 29, 149, 0.15);
+}
+
+.navbar .logo,
+.navbar nav a {
+  color: #ffffff;
+}
+
+.navbar nav a:hover {
+  color: var(--eco-mint);
+}
+
+/* Homepage Hero */
+.hero-section {
+  background: linear-gradient(
+    120deg,
+    var(--eco-lavender),
+    #EDE9FE,
+    #ECFDF5
+  );
+}
+
+.hero-label {
+  background: #EDE9FE;
+  color: var(--eco-purple);
+}
+
+.hero-content h1 {
+  color: var(--eco-purple);
+}
+
+.hero-content h1 span {
+  color: var(--eco-violet);
+}
+
+.hero-description {
+  color: var(--eco-muted);
+}
+
+.hero-tagline {
+  color: var(--eco-purple);
+}
+
+.hero-visual {
+  background: linear-gradient(
+    145deg,
+    #DDD6FE,
+    #DCFCE7
+  );
+  box-shadow: 0 20px 50px rgba(76, 29, 149, 0.12);
+}
+
+.hero-visual h2 {
+  color: var(--eco-purple);
+}
+
+.hero-visual p {
+  color: var(--eco-text);
+}
+
+/* Buttons */
+.primary-button {
+  background: var(--eco-violet);
+  color: #ffffff;
+}
+
+.primary-button:hover {
+  background: var(--eco-purple);
+}
+
+.secondary-button {
+  background: #DCFCE7;
+  color: var(--eco-purple);
+}
+
+.secondary-button:hover {
+  background: var(--eco-mint);
+}
+
+/* Section headings */
+.section-heading span {
+  color: var(--eco-violet);
+}
+
+.section-heading h2 {
+  color: var(--eco-purple);
+}
+
+.section-heading p {
+  color: var(--eco-muted);
+}
+
+/* Feature cards */
+.features-section,
+.portal-section {
+  background: #ffffff;
+}
+
+.feature-card {
+  background: var(--eco-lavender);
+  border-color: #DDD6FE;
+}
+
+.feature-card:hover {
+  box-shadow: 0 12px 30px rgba(76, 29, 149, 0.12);
+}
+
+.feature-icon {
+  background: #DCFCE7;
+}
+
+.feature-card h3 {
+  color: var(--eco-purple);
+}
+
+/* How it works */
+.how-section {
+  background: linear-gradient(
+    135deg,
+    var(--eco-lavender),
+    #ECFDF5,
+    #ffffff
+  );
+}
+
+.step-card {
+  border-color: #DDD6FE;
+  box-shadow: 0 8px 25px rgba(76, 29, 149, 0.07);
+}
+
+.step-number {
+  color: var(--eco-violet);
+}
+
+.step-icon {
+  background: #DCFCE7;
+}
+
+.step-card h3 {
+  color: var(--eco-purple);
+}
+
+/* Portal cards */
+.portal-card {
+  border-color: #DDD6FE;
+  background: linear-gradient(
+    145deg,
+    var(--eco-lavender),
+    #ffffff
+  );
+}
+
+.admin-portal {
+  background: linear-gradient(
+    145deg,
+    #DCFCE7,
+    #ffffff
+  );
+}
+
+.portal-card h3 {
+  color: var(--eco-purple);
+}
+
+/* Footer */
+.main-footer {
+  background: var(--eco-purple);
+}
+
+.footer-brand h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Login and Registration */
+.auth-section,
+.welcome-section {
+  background: linear-gradient(
+    135deg,
+    var(--eco-lavender),
+    #EDE9FE,
+    #ECFDF5
+  );
+}
+
+.auth-card,
+.welcome-card {
+  border: 1px solid #DDD6FE;
+  box-shadow: 0 10px 35px rgba(76, 29, 149, 0.10);
+}
+
+.auth-card h1,
+.welcome-card h1 {
+  color: var(--eco-purple);
+}
+
+.auth-card label {
+  color: var(--eco-text);
+}
+
+.auth-card input:focus,
+.welcome-card input:focus {
+  border-color: var(--eco-violet);
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.10);
+}
+
+.auth-card form button,
+.welcome-card form button {
+  background: linear-gradient(
+    90deg,
+    var(--eco-purple),
+    var(--eco-violet)
+  );
+}
+
+.auth-switch a {
+  color: var(--eco-violet);
+}
+
+/* Citizen Dashboard */
+.citizen-dashboard {
+  background: #F8F6FF;
+}
+
+.citizen-sidebar {
+  background: #ffffff;
+  box-shadow: 3px 0 15px rgba(76, 29, 149, 0.07);
+}
+
+.sidebar-brand h2,
+.citizen-topbar h1 {
+  color: var(--eco-purple);
+}
+
+.sidebar-nav a:hover,
+.sidebar-nav a.active {
+  background: var(--eco-lavender);
+  color: var(--eco-violet);
+}
+
+.citizen-welcome {
+  background: linear-gradient(
+    120deg,
+    var(--eco-purple),
+    var(--eco-violet)
+  );
+}
+
+.summary-count {
+  color: var(--eco-violet);
+}
+
+.summary-card-icon {
+  background: #DCFCE7;
+}
+
+/* Waste report form */
+.report-form-section,
+.dashboard-placeholder,
+.summary-card,
+.my-report-card {
+  border-color: #DDD6FE;
+}
+
+.report-form-group label {
+  color: var(--eco-purple);
+}
+
+.report-form-group input:focus,
+.report-form-group select:focus,
+.report-form-group textarea:focus {
+  border-color: var(--eco-violet);
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.10);
+}
+
+.report-submit-btn {
+  background: linear-gradient(
+    90deg,
+    var(--eco-purple),
+    var(--eco-violet)
+  );
+}
+
+.report-progress .progress-step.completed .progress-circle,
+.report-progress .progress-line.active {
+  background: #16A34A;
+}
+
+.report-progress .progress-step.completed .progress-circle {
+  border-color: #16A34A;
+}
+
+/* Admin Dashboard */
+.admin-dashboard {
+  background: #F8F6FF;
+}
+
+.admin-sidebar {
+  background: linear-gradient(
+    180deg,
+    var(--eco-purple),
+    var(--eco-violet)
+  );
+}
+
+.admin-sidebar-logout {
+  color: var(--eco-purple);
+}
+
+.admin-welcome {
+  background: linear-gradient(
+    120deg,
+    #EDE9FE,
+    #DCFCE7
+  );
+}
+
+.admin-welcome h1,
+.admin-topbar h2 {
+  color: var(--eco-purple);
+}
+
+.admin-welcome-label {
+  color: var(--eco-violet);
+}
+
+.admin-summary-card strong {
+  color: var(--eco-purple);
+}
+
+.admin-summary-icon {
+  background: var(--eco-lavender);
+}
+
+.admin-report-card,
+.admin-summary-card {
+  border-color: #DDD6FE;
+}
+
+/* Admin report actions */
+.admin-view-details-btn {
+  background: var(--eco-lavender);
+  color: var(--eco-purple);
+  border-color: #DDD6FE;
+}
+
+.admin-view-details-btn:hover {
+  background: var(--eco-purple);
+}
+
+.admin-modal-header {
+  background: linear-gradient(
+    120deg,
+    #EDE9FE,
+    #DCFCE7
+  );
+}
+
+.admin-modal-header h2,
+.admin-modal-body h3 {
+  color: var(--eco-purple);
+}
+
+.admin-modal-footer button,
+.admin-update-status-btn {
+  background: var(--eco-purple);
+}
+
+.admin-status-update {
+  background: var(--eco-lavender);
+  border-color: #DDD6FE;
+}
+
+.admin-status-update h3 {
+  color: var(--eco-purple);
+}
+
+/* Consistent focus visibility */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--eco-violet);
+  outline-offset: 3px;
+}

@@ -68,7 +68,7 @@ function Home() {
           </h1>
 
           <p className="hero-description">
-            Join BinBridge to report waste problems, track
+            Join EcoTrack to report waste problems, track
             garbage collection and help create cleaner,
             healthier communities.
           </p>
@@ -129,7 +129,7 @@ function Home() {
           <span>HOW IT WORKS</span>
           <h2>Three Simple Steps to a Cleaner Community</h2>
           <p>
-            BinBridge makes waste reporting and management
+            EcoTrack makes waste reporting and management
             simple for everyone.
           </p>
         </div>
@@ -155,7 +155,7 @@ function Home() {
       <section className="portal-section">
         <div className="section-heading">
           <span>GET STARTED</span>
-          <h2>Choose Your BinBridge Portal</h2>
+          <h2>Choose Your EcoTrack Portal</h2>
           <p>
             Access the appropriate portal to participate
             in smarter waste management.
@@ -174,7 +174,7 @@ function Home() {
             </p>
 
             <Link to="/register" className="primary-button">
-              Join as Citizen →
+             Join EcoTrack as Citizen →
             </Link>
           </div>
 

@@ -18,18 +18,27 @@ function Login() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setError("");
+
+    // Validate email and password
+    if (!email.trim() || !password.trim()) {
+      setError("Please enter your email and password.");
+      return;
+    }
+
     setLoading(true);
 
     try {
       const response = await API.post("/users/login", {
-        email,
+        email: email.trim(),
         password,
       });
 
       const { token, user } = response.data;
 
+      // Save login details
       login(user, token);
 
+      // Redirect based on user role
       if (user.role === "admin") {
         navigate("/admin/dashboard");
       } else {
@@ -54,7 +63,7 @@ function Login() {
           <h1>Welcome Back!</h1>
 
           <p className="auth-subtitle">
-            Login to your BinBridge account
+            Login to your EcoTrack account
           </p>
 
           <form onSubmit={handleSubmit}>

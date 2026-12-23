@@ -1,11 +1,13 @@
 
 import { Link } from "react-router-dom";
+import { Leaf } from "lucide-react";
 
 function Navbar() {
   return (
     <header className="navbar">
       <Link to="/" className="logo">
-        🌿 BinBridge
+        <Leaf size={26} />
+        <span>EcoTrack</span>
       </Link>
 
       <nav>

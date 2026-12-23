@@ -252,7 +252,7 @@ function CitizenDashboard() {
         {/* Sidebar */}
         <aside className="citizen-sidebar">
           <div className="sidebar-brand">
-            <h2>🌿 BinBridge</h2>
+            <h2>🌿 EcoTrack</h2>
             <p>Citizen Portal</p>
           </div>
 

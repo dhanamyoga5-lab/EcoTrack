@@ -76,7 +76,7 @@ if (password !== confirmPassword) {
           <h1>Create Account</h1>
 
           <p className="auth-subtitle">
-            Join BinBridge and build a cleaner community.
+            Join EcoTrack and build a cleaner community.
           </p>
 
           <form onSubmit={handleSubmit}>

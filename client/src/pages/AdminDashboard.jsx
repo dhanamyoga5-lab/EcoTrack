@@ -214,7 +214,7 @@ function AdminDashboard() {
       <div className="admin-dashboard">
         <aside className="admin-sidebar">
           <div className="admin-sidebar-brand">
-            <h2>🌿 BinBridge</h2>
+            <h2>EcoTrack</h2>
             <p>Admin Panel</p>
           </div>
 
@@ -222,14 +222,9 @@ function AdminDashboard() {
             <a href="#overview" className="active">
               <span>📊</span> Dashboard
             </a>
+
             <a href="#reports">
               <span>📋</span> All Reports
-            </a>
-            <a href="#users">
-              <span>👥</span> Citizens
-            </a>
-            <a href="#settings">
-              <span>⚙️</span> Settings
             </a>
           </nav>
 
@@ -265,9 +260,10 @@ function AdminDashboard() {
               <h1>Welcome, {user?.name || "Admin"}!</h1>
               <p>
                 Manage waste reports and help build
-                cleaner communities with BinBridge.
+                cleaner communities with EcoTrack.
               </p>
             </div>
+
             <div className="admin-welcome-icon">🏙️</div>
           </section>
 
@@ -376,6 +372,7 @@ function AdminDashboard() {
                   >
                     <div className="admin-report-header">
                       <h3>{report.wasteType}</h3>
+
                       <span
                         className={`admin-report-status ${
                           report.status === "Reported"
@@ -394,20 +391,24 @@ function AdminDashboard() {
                         <strong>Area:</strong>{" "}
                         {report.area || "Not provided"}
                       </p>
+
                       <p>
                         <strong>Landmark:</strong>{" "}
                         {report.landmark || "Not provided"}
                       </p>
+
                       <p>
                         <strong>Description:</strong>{" "}
                         {report.description || "Not provided"}
                       </p>
+
                       <p>
                         <strong>Citizen:</strong>{" "}
                         {report.reportedBy?.name ||
                           report.reportedBy?.email ||
                           "Citizen"}
                       </p>
+
                       <p>
                         <strong>Reported Date:</strong>{" "}
                         {formatDate(report.createdAt)}
@@ -452,7 +453,7 @@ function AdminDashboard() {
               >
                 <div className="admin-modal-header">
                   <div>
-                    <span>BINBRIDGE REPORT</span>
+                    <span>ECOTRACK REPORT</span>
                     <h2 id="report-details-title">
                       Report Details
                     </h2>
